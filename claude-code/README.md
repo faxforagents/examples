@@ -13,7 +13,7 @@ Claude Code asks once whether to trust the project's `.mcp.json`. The file point
 read from the environment, so nothing secret is in the file.
 
 Then paste the contents of [`PROMPT.md`](PROMPT.md). The expected run is `prepare_fax`, `quote_fax`,
-`send_approved_fax`, a few `get_fax_status` calls, `get_delivery_evidence`, and a four line report
+`send_approved_fax`, a few `get_fax_status` calls, `get_fax_receipt`, and a four line report
 that says `delivered` only because the evidence is there.
 
 Prefer the key to stay on your machine? Use the stdio package instead.
